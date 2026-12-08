@@ -50,6 +50,7 @@ Ansvarlig: Tommy Holm Barnbæk
 
 | Dato | Postering | Beløb | Saldo |
 |---|---|---:|---:|
+| 08/12/2026 | Gistrup Julecup - egenbetaling (7\*50 pr. deltagende spiller) | 350 | 2.794 |
 | 09/11/2026 | Gistrup Julecup - udlæg | -450 | 2.444 |
 | 09/11/2026 | Støvring Julecup - rabat retur | 140 | 2.894 |
 | 03/11/2026 | Himmerland Cup - udlæg | -500 | 2.754 |
