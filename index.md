@@ -24,8 +24,7 @@ Kontakt os, hvis man ikke har mulighed for at vaske tøjet.
 
 | | Spiller | Antal vask |
 |---|---|---:|
-| **Næste** | Freja Christiansen | 0 |
-| | Louise Ringberth | 0 |
+| **Næste** | Louise Ringberth | 0 |
 | | Maja Kristensen | 0 |
 | | Merjem Dzanovic | 0 |
 | | Ella Buus Stokbro | 0 |
@@ -41,6 +40,7 @@ Kontakt os, hvis man ikke har mulighed for at vaske tøjet.
 | | Asta Horsfeldt Pilgaard | 1 |
 | | Julie Uldahl Larsen | 1 |
 | | Carla Larsen | 1 |
+| | Freja Christiansen | 1 |
 
 ## Holdkasse
 
