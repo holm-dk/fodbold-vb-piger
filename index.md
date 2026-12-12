@@ -28,8 +28,6 @@ Kontakt os, hvis man ikke har mulighed for at vaske tøjet.
 | | Louise Ringberth | 0 |
 | | Maja Kristensen | 0 |
 | | Merjem Dzanovic | 0 |
-| | Carolina Fillippa Andersen | 0 |
-| | Elisabeth Lykkegaard Jensen | 0 |
 | | Ida Marie Hav Vinther | 0 |
 | | Johanne Fribert Poulsen | 0 |
 | | Ellen Bamberg-Kjeldal | 1 |
