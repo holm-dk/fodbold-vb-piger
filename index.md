@@ -48,12 +48,12 @@ Ansvarlig: Tommy Holm Barnbæk
 
 | Dato | Postering | Beløb | Saldo |
 |---|---|---:|---:|
-| 08/12/2026 | Gistrup Julecup - egenbetaling (7\*50 pr. deltagende spiller) | 350 | 2.794 |
-| 09/11/2026 | Gistrup Julecup - udlæg | -450 | 2.444 |
+| 08/12/2026 | Gistrup Julecup - spillernes andel retur (7 × 50 kr.) | 350 | 2.794 |
+| 09/11/2026 | Gistrup Julecup - deltagergebyr | -450 | 2.444 |
 | 09/11/2026 | Støvring Julecup - rabat retur | 140 | 2.894 |
-| 03/11/2026 | Himmerland Cup - udlæg | -500 | 2.754 |
-| 01/11/2026 | UV Stævne Frederikshavn - udlæg | -450 | 3.254 |
-| 31/10/2026 | Støvring Julecup - udlæg | -700 | 3.704 |
+| 03/11/2026 | Himmerland Cup - deltagergebyr | -500 | 2.754 |
+| 01/11/2026 | UV Stævne Frederikshavn - deltagergebyr | -450 | 3.254 |
+| 31/10/2026 | Støvring Julecup - deltagergebyr | -700 | 3.704 |
 | 18/09/2026 | Drikkedunke | -580 | 4.404 |
 | 17/08/2026 | Deltagergebyr, Aabybro Sensommer Cup 2026 | -600 | 4.984 |
 | 05/08/2026 | Officielt Vildbjerg Cup holdfoto til deltagende spillere (11 stk) | -385 | 5.584 |
